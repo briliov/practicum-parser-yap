@@ -4,13 +4,8 @@ Practicum Parser YAP is a command-line Python web scraper for parsing `docs.pyth
 
 ## TECH STACK
 
-![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Requests-Cache](https://img.shields.io/badge/Requests_Cache-black?style=for-the-badge&logoColor=#005FAD)
-![PrettyTable](https://img.shields.io/badge/PrettyTable-black?style=for-the-badge&logoColor=#005FAD)
-![BeautifulSoup4](https://img.shields.io/badge/requests-black?style=for-the-badge&logoColor=#005FAD)
-![LXML](https://img.shields.io/badge/xml-black?style=for-the-badge&logo=xml&logoColor=#005FAD)
-![SQLite](https://img.shields.io/badge/SQLite-black?style=for-the-badge&logo=sqlite&logoColor=blue)
-![Git](https://img.shields.io/badge/git-black.svg?style=for-the-badge&logo=git&logoColor=orange)
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
 
 ## Project Structure
 
