@@ -1,6 +1,10 @@
 # Practicum Parser YAP
 
 <!-- TECH_STACK:START layout="inline" -->
+<p>
+  <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
+  <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" vspace="4" hspace="3"></a>
+</p>
 <!-- TECH_STACK:END -->
 
 Practicum Parser YAP is a command-line Python web scraper for parsing `docs.python.org`, featuring HTTP response caching, rotating file logging, and multiple output formats.
