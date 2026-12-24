@@ -1,11 +1,9 @@
 # Practicum Parser YAP
 
+<!-- TECH_STACK:START layout="inline" -->
+<!-- TECH_STACK:END -->
+
 Practicum Parser YAP is a command-line Python web scraper for parsing `docs.python.org`, featuring HTTP response caching, rotating file logging, and multiple output formats.
-
-## TECH STACK
-
-<!-- PROJECTS:START -->
-<!-- PROJECTS:END -->
 
 ## Project Structure
 
